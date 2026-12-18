@@ -9,7 +9,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-5082-9536"
     affiliation: "The Ohio State University"
   - family-names: Saad
-    given-names: Serat
+    given-names: Serat Mahmud
     orcid: "https://orcid.org/0009-0004-9592-2311"
     affiliation: "The Ohio State University"
 version: "0.3.1"
@@ -28,7 +28,7 @@ preferred-citation:
       given-names: Yuan-Sen
       orcid: "https://orcid.org/0000-0001-5082-9536"
     - family-names: Saad
-      given-names: Serat
+      given-names: Serat Mahmud
       orcid: "https://orcid.org/0009-0004-9592-2311"
   year: 2026
   doi: "10.48550/arXiv.2610.07112"
